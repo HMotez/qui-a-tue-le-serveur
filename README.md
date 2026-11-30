@@ -23,6 +23,10 @@ Le joueur mène l'enquête : il interroge six suspects, analyse les pièces du d
 
 Le jeu, en français, s'adresse aux étudiants en informatique et à toute personne qui découvre les API web. Il se joue seul ou se projette en classe, avec un animateur.
 
+## Démo
+
+[![Démo animée : introduction, interrogatoires, carnet d'indices, logs du serveur et accusation](docs/demo.webp)](https://qui-a-tue-le-serveur.vercel.app)
+
 ## Les suspects
 
 | # | Suspect | Surnom | Rôle dans le système |
@@ -95,7 +99,7 @@ Ou importez le dépôt sur [vercel.com/new](https://vercel.com/new) avec le pres
 qui-a-tue-le-serveur/
 ├── index.html      # le jeu complet : styles, personnages, enquête et navigation
 ├── .vercelignore   # fichiers exclus du site en ligne (dont la solution)
-├── docs/           # captures d'écran du README
+├── docs/           # démo animée et captures d'écran du README
 └── README.md
 ```
 
